@@ -27,7 +27,7 @@ export default function Hero() {
           </h1>
 
           <h2 className="text-2xl text-gray-300 mt-6">
-            Data Analyst | AI & Data Science Student
+            Aspiring AI/ML Engineer | Data Analyst | AI & Data Science Student
           </h2>
 
           <p className="text-gray-400 mt-8 leading-8 max-w-xl">
